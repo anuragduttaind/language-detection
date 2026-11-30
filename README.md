@@ -5,6 +5,7 @@ A Multinomial Naive Bayes model that predicts the language of a text from 22 lan
 <p align="center">
   <img src="images/confusion-matrix.png" alt="Confusion matrix on the test set" width="600">
 </p>
+
 ## Overview
 The goal is to detect the language of a short piece of text. The dataset has 22,000 text samples and 2 columns (`Text`, `language`), with 1,000 samples for each of 22 languages. Each text is converted to word counts (bag of words), and a Multinomial Naive Bayes classifier is trained on them.
 
@@ -33,7 +34,6 @@ Limitation: the model only knows the 22 languages in the dataset. Text in any ot
 │   └── confusion-matrix.png
 ├── notebooks/
 │   └── language-detection.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
